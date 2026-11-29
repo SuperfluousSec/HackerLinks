@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://github.com/r1k0t3k1/payload-development-lab
 https://github.com/S12cybersecurity/HyperLoader
 https://x.com/ipurple/status/2126612954397409287
 https://rexmax.dev/posts/phantomctx-new-approach-to-activation-context-hijacking-for-edr-evasion/
