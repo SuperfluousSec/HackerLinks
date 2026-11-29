@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://github.com/S12cybersecurity/HyperLoader
 https://x.com/ipurple/status/2126612954397409287
 https://github.com/briskets/CVE-2026-126187-poc
 https://github.com/gabrielunknown/cve-2026-6460_postgresql_rce
