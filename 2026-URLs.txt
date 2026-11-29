@@ -3,6 +3,7 @@
 
 https://github.com/S12cybersecurity/HyperLoader
 https://x.com/ipurple/status/2126612954397409287
+https://rexmax.dev/posts/phantomctx-new-approach-to-activation-context-hijacking-for-edr-evasion/
 https://github.com/briskets/CVE-2026-126187-poc
 https://github.com/gabrielunknown/cve-2026-6460_postgresql_rce
 https://github.com/dinosn/CVE-2026-123890
