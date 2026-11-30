@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://github.com/ricardojoserf/WPSplinter
 https://github.com/nukeratframework/nukerat
 https://github.com/r1k0t3k1/payload-development-lab
 https://github.com/S12cybersecurity/HyperLoader
