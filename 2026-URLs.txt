@@ -1,6 +1,8 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://usb2shell.com
+https://nebusec.ai/research/artexpot/
 https://github.com/dinosn/CVE-2026-99362/
 https://github.com/ricardojoserf/WPSplinter
 https://github.com/nukeratframework/nukerat
