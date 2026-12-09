@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://github.com/cssxn/CVE-2026-142748/tree/main
 https://www.slcyber.io/research/nemesiis-writeup
 https://x.com/x_miokawaii_x/status/2130607567726576054
 https://iis2bleed.com/
