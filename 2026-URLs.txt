@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://subjective.work/blog/saenguine/en.html
 https://github.com/cssxn/CVE-2026-142748/tree/main
 https://www.slcyber.io/research/nemesiis-writeup
 https://x.com/x_miokawaii_x/status/2130607567726576054
