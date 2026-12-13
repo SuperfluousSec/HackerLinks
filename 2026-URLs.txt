@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://thecybersecguru.com/exploits/mediatek-mt-wifi-saenguine-wpa3-exploit/
 https://x.com/sysxplore/status/2132160986027319408
 https://github.com/radvansec/CVE-2026-140097
 https://x.com/viehgroup/status/2131720173233357177
