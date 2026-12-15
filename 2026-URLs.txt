@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://decoder.cloud/2022/09/21/giving-juicypotato-a-second-chance-juicypotatong/
 https://scnx.com/yazilar/unauthenticated-command-execution-in-fortigate-ha-cve-2026-126259
 https://github.com/markmini1234/ARTEX-Ultra
 https://github.com/dinosn/CVE-2026-141110
