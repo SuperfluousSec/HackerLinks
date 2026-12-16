@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://www.oracle24shell.com/
 https://github.com/Whispergate/Erebus
 https://github.com/OffsecPierogi/HelloThief
 https://decoder.cloud/2022/09/21/giving-juicypotato-a-second-chance-juicypotatong/
