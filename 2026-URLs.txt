@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://github.com/striga-ai/CVE-2026-137827?v=4
 https://github.com/XueDugu/dlink-r15-dns-trigger-telnet-backdoor-evidence
 https://github.com/0x45dd/CVE-2026-156569
 https://remote-wire.org/posts/cve-2026-82028/
