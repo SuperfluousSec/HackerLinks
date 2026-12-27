@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://nasm.re/posts/linux-lpe/
 https://x.com/nasm_re/status/2136881720917995699
 https://github.com/striga-ai/CVE-2026-137827?v=4
 https://github.com/XueDugu/dlink-r15-dns-trigger-telnet-backdoor-evidence
