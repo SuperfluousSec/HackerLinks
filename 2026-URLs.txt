@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://github.com/V4bel/THE-TCP-RCE
 https://ikotaslabs.com/news/2026-12-28/
 https://nasm.re/posts/apparmor_bypass/
 https://nasm.re/posts/linux-lpe/
