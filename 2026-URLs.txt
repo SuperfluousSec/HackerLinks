@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://lore.kernel.org/all/2026122204-CVE-2026-157642-a4aa@gregkh/
 https://github.com/V4bel/THE-TCP-RCE
 https://ikotaslabs.com/news/2026-12-28/
 https://nasm.re/posts/apparmor_bypass/
