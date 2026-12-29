@@ -1,6 +1,7 @@
 2026 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://github.com/dinosn/CVE-2026-126983
 https://www.gendigital.com/blog/insights/research/kb-backdoor
 https://lore.kernel.org/all/2026122204-CVE-2026-157642-a4aa@gregkh/
 https://github.com/V4bel/THE-TCP-RCE
