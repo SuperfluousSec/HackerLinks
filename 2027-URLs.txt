@@ -1,4 +1,5 @@
 2027 Hacker URLs (Oldest at the Bottom)
 ==============================================================
 
+https://hackers-arise.com/digital-forensics-evading-av-edr-during-credential-extraction-with-deadmatter/
 https://github.com/JerryLinLinLin/sandvisor
